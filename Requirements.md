@@ -1,1 +1,50 @@
-TO DO
+## Requirements
+### 1. Functional Requirements
+#### 1.1 User Requirements
+##### 1.1.1 Users
+###### 1.1.1.1 Registered Users
+* **1.1.1.1.1** Registered users shall be able to visualize any type of goal models with their input data.
+* **1.1.1.1.2** Registered users shall be able to add sub goals or sub tasks to the existing model.
+* **1.1.1.1.3** Registered users shall be able to delete sub goals or sub tasks from the existing model.
+* **1.1.1.1.4** Registered users shall be able to modify the existing model in terms of colors, shapes and size.
+* **1.1.1.1.5** Registered users shall be able to access to their goal models which are created and modified before.
+* **1.1.1.1.6** Registered users shall be able to export their visualized models in PNG format.
+###### 1.1.1.2 Guest Users
+* **1.1.1.2.1** Registered users shall only be able to visualize any type of goal models with their input data.
+
+
+##### 1.1.2 Registration and Login
+*  **1.1.2.1** Unregistered users shall be able to register after giving the necessary information.<br>
+*   **1.1.2.1.1** Users shall provide their email address while registering.
+*   **1.1.2.1.2** Users shall provide their names  while registering.
+*   **1.1.2.1.3** Users shall set up a password while registering to the system.
+*  **1.1.2.2** Registered users shall be able to login to the system.
+*  **1.1.2.2.1**  Users shall be able to login to the system using their email address and their passwords.
+*  **1.1.2.2.2**  The users that had forgotten their passwords shall be able to set up a new password with a verification e-mail.
+
+#### 1.2 System Requirements
+##### 1.2.1 Goal Models
+*  **1.2.1.1** The system should support the three types of goal models.
+*  **1.2.1.2** The system should accept input data in the form of -----.
+
+##### 1.2.2 Editing and Modifiying
+*  **1.2.2.1** The system should give the authorization to registered users adding sub goals or sub tasks to the existing model.
+*  **1.2.2.2** The system should give the authorization to registered users deleting sub goals or sub tasks to the existing model.
+*  **1.2.2.3** The system should give the authorization to registered users modifying the existing model in terms of colors, shapes and size.
+
+### 2. Nonfunctional Requirements
+
+#### 2.1. Security
+*  **2.1.1** The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
+*  **2.1.2**  System shall be protected against SQL injection.
+*  **2.1.3** Storing of passwords should conform to security standards such as hashing.
+
+#### 2.2. Reliability
+*  **2.2.1** The system shall serve to 300 users without breaking.
+
+#### 2.3. Availability
+*  **2.3.1**  Project shall be available on Web platforms.
+
+#### 2.4. Performance
+*  **2.4.1** The system shall respond to 100 requests per second.
+*  **2.4.2** Maximum response time shall be at most 500 ms.
