@@ -10,7 +10,7 @@
 * **1.1.1.1.5** Registered users shall be able to access to their goal models which are created and modified before.
 * **1.1.1.1.6** Registered users shall be able to export their visualized models in PNG format.
 ###### 1.1.1.2 Guest Users
-* **1.1.1.2.1** Registered users shall only be able to visualize any type of goal models with their input data.
+* **1.1.1.2.1** Guest users shall only be able to visualize any type of goal models with their input data.
 
 
 ##### 1.1.2 Registration and Login
