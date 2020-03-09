@@ -24,13 +24,13 @@
 
 #### 1.2 System Requirements
 ##### 1.2.1 Goal Models
-*  **1.2.1.1** The system should support the three types of goal models.
-*  **1.2.1.2** The system should accept input data in the form of -----.
+*  **1.2.1.1** The system should support the three strategies of goal models.
+*  **1.2.1.2** The system should accept JSON data as input.
 
 ##### 1.2.2 Editing and Modifiying
 *  **1.2.2.1** The system should give the authorization to registered users adding sub goals or sub tasks to the existing model.
-*  **1.2.2.2** The system should give the authorization to registered users deleting sub goals or sub tasks to the existing model.
-*  **1.2.2.3** The system should give the authorization to registered users modifying the existing model in terms of colors, shapes and size.
+*  **1.2.2.2** The system should give the authorization to registered users deleting sub goals or sub tasks from the existing model.
+*  **1.2.2.3** The system should give the authorization to registered users modifying the existing model in terms of object, role and relationship name.
 
 ### 2. Nonfunctional Requirements
 
@@ -40,7 +40,7 @@
 *  **2.1.3** Storing of passwords should conform to security standards such as hashing.
 
 #### 2.2. Reliability
-*  **2.2.1** The system shall serve to 300 users without breaking.
+*  **2.2.1** The system shall serve to 3000 users without breaking.
 
 #### 2.3. Availability
 *  **2.3.1**  Project shall be available on Web platforms.
